@@ -1,4 +1,7 @@
 # AWS resilient web infrastructure
+
+[![CI](https://github.com/isrealabioye/aws-resilient-web-infrastructure/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/isrealabioye/aws-resilient-web-infrastructure/actions/workflows/ci.yml)
+
 Deployable CloudFormation example for HTTPS Application Load Balancer, private EC2 instances, health-based Auto Scaling and rolling changes. **Not deployed. AWS resources can incur charges.**
 
 ## Prerequisites
@@ -17,3 +20,9 @@ No SSH ingress, no instance public IPs, IMDSv2 required and only the ALB can rea
 ## Continuous integration
 
 GitHub Actions runs the local validation workflow on pushes, pull requests and manual dispatch. CI uses an ephemeral GitHub-hosted Linux runner, sample data and read-only/no-deploy checks. It never connects to production hosts or creates cloud resources. CI is not evidence of a live production deployment.
+
+## Architecture / validation flow
+
+![Architecture diagram](docs/architecture.png)
+
+CloudFormation lint and service unit tests only; AWS resources are not provisioned.
